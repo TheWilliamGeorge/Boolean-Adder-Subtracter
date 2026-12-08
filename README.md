@@ -1,4 +1,4 @@
-# Boolean-Adder-Subtracter
+# Breadboard Boolean Adder-Subtracter
 A simple 4-bit adder/subtracter using only logic gates
 
 - BOM: [BOM.md](BOM.md)
