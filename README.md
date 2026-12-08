@@ -5,7 +5,7 @@ A simple 4-bit adder/subtracter using only logic gates
 - BOM: [BOM.csv](BOM.csv)
 - Journal: [JOURNAL.md](JOURNAL.md)
 - Logic gate design: [logic.png](logic.png)
-- Logic gate design source file: [mokxi.json](mokxi.json)
+- Logic gate design source file: [mokxi.json](mokxi.json) (import to [https://mokxi.com/](https://mokxi.com/) to view)
 - Breadboard design: [breadboard.png](breadboard.png)
 - No source file for breadboard since TinkerCad won't let you export them
 
